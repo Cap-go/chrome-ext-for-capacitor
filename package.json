@@ -14,7 +14,7 @@
     "zip": "npm run build && node create-extension-zip.js"
   },
   "dependencies": {
-    "@capacitor/core": "^8.5.3",
+    "@capacitor/core": "^9.0.0",
     "archiver": "^8.0.0"
   },
   "devDependencies": {
